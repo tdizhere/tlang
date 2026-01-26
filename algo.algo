@@ -1,0 +1,17 @@
+ALGORITHM FindDuplicate
+INPUT A
+
+FOR EACH x IN A
+    SET count = 0
+    FOR EACH y IN A
+        IF y == x THEN
+            SET count = count + 1
+        END IF
+    END FOR
+
+    IF count > 1 THEN
+        RETURN x
+    END IF
+END FOR
+
+RETURN -1
