@@ -1,0 +1,58 @@
+tlang
+=====
+
+**tlang** is a lightweight tool that lets you run algorithms directly—without writing full implementation code.
+
+Instead of coding the algorithm manually, you simply write the logic in a .algo file, and tlang converts it into executable code.
+
+> \[!NOTE\]**Version:** v1 (Weekend project)
+
+🚀 Installation
+---------------
+
+Install **tlang** directly from GitHub using pip:
+
+Bash
+
+`   pip install git+https://github.com/tdizhere/tlang.git   `
+
+📄 How to Use
+-------------
+
+1.  Write your algorithm in a .algo file (currently supports **arrays** only).
+    
+2.  Run it using the command line:
+    
+
+Bash
+
+`   tlang .algo   `
+
+### 📌 Example
+
+Create a file named example.algo and write your algorithm steps. Then, execute it:
+
+Bash
+
+`   tlang example.algo   `
+
+🧠 Logic (How it works)
+-----------------------
+
+tlang acts as a translator between human-readable algorithm logic and real code.
+
+1.  **Parsing:** It reads the steps written in your .algo file.
+    
+2.  **Translation:** It parses the logic and converts the steps into executable Python code.
+    
+3.  **Execution:** It runs the generated code instantly, allowing you to test logic without manual implementation.
+    
+
+⚙️ Notes
+--------
+
+*   **Version 1:** This is an initial release.
+    
+*   **Support:** Currently supports array-based algorithms only.
+    
+*   **Project Scope:** Designed as a simple weekend project aimed at simplifying algorithm execution and prototyping.
