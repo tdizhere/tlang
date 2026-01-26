@@ -48,6 +48,28 @@ tlang acts as a translator between human-readable algorithm logic and real code.
 3.  **Execution:** It runs the generated code instantly, allowing you to test logic without manual implementation.
     
 
+| Feature                    | Supported | Notes |
+|---------------------------|:---------:|------|
+| Algorithm Header          | ✅ | `ALGORITHM <Name>` required |
+| Input Declaration         | ✅ | `INPUT a, b, ...` |
+| SET Statement             | ✅ | `SET x = expr` |
+| RETURN Statement          | ✅ | Exactly one RETURN required |
+| IF Statement              | ✅ | `IF cond THEN ... END IF` |
+| FOR EACH Loop             | ✅ | `FOR EACH x IN arr ... END FOR` |
+| Nested Blocks             | ✅ | Nested IF/LOOP supported |
+| Arithmetic Operators      | ✅ | `+ - * / %` |
+| Comparison Operators      | ✅ | `== != > < >= <=` |
+| Execution Trace Output    | ✅ | Shows step-by-step trace |
+| Function Calls            | ❌ | Blocked for security |
+| Attribute Access          | ❌ | Blocked for security |
+| Boolean Operators         | ❌ | `and`, `or`, `not` blocked |
+| Chained Comparisons       | ❌ | `1 < x < 5` blocked |
+| Lists / Dicts / Sets in expr | ❌ | Not allowed in expressions |
+| User-defined Functions    | ❌ | Not supported yet |
+
+
+
+
 ⚙️ Notes
 --------
 
