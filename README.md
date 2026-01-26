@@ -26,7 +26,7 @@ Bash
 
 Bash
 
-`   tlang .algo   `
+`   tlang .filenamealgo   `
 
 ### 📌 Example
 
