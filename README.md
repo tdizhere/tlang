@@ -5,7 +5,8 @@ tlang
 
 Instead of coding the algorithm manually, you simply write the logic in a .algo file, and tlang converts it into executable code.
 
-> \[!NOTE\]**Version:** v1 (Weekend project)
+> [!NOTE]
+> Version: v1 (Weekend project)
 
 🚀 Installation
 ---------------
@@ -26,7 +27,7 @@ Bash
 
 Bash
 
-`   tlang .filenamealgo   `
+`   tlang <filename>.algo   `
 
 ### 📌 Example
 
